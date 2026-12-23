@@ -1,0 +1,37 @@
+# Psychology of Influence
+
+A series of vertical Shorts (1080x1920, 24 fps), animated in code as a 3D paper pop-up book.
+
+| Chapter | Video | Length |
+|---|---|---|
+| 1. Why Trying to Impress People Backfires | `chapter-1-why-impressing-people-backfires/ch1-why-impressing-people-backfires.mp4` | 0:29 |
+| 2. New York, 1936 & The Brain-Scan Trap | `chapter-2-brain-scan-trap/ch2-brain-scan-trap.mp4` | 0:41 |
+
+Each chapter folder holds:
+
+- the finished video and `captions.srt`
+- `lines.json`, `voices/`: script lines and voice recordings
+- `fonts/`: fonts, under the SIL Open Font License (see `fonts/OFL.md`)
+- `build/`: animation and audio source
+
+## Rebuild a chapter
+
+Needs Node, Playwright with Chromium, Python 3 with numpy and scipy, and ffmpeg.
+
+```sh
+cd chapter-2-brain-scan-trap/build
+npm install
+python3 timeline.py          # line timings, captions.srt
+python3 audio.py             # music, effects and voices -> mix.wav
+node shoot.js still 5 20     # test frames -> stills/
+node shoot.js seq 0 1        # all frames -> frames/ (seq WORKER WORKERS to split the work)
+ffmpeg -i mix.wav -af loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000 fin.wav
+ffmpeg -framerate 24 -i frames/%05d.jpg -i fin.wav -c:v libx264 -crf 19 -pix_fmt yuv420p \
+  -c:a aac -b:a 256k -movflags +faststart ../video.mp4
+```
+
+To re-record the narration, `voice.py` needs the `kokoro-onnx` package and its model files in a `models/` folder
+inside the chapter (`k.onnx`, and the `bm_george` voice as `bm_george.bin`). They are too large to keep here. After
+changing a line, delete `voices/words.json`; `timeline.py` then needs `faster-whisper` to time the words again.
+
+Scenes and camera are in `main.js`, characters in `chars.js`, paper and pop-up helpers in `lib.js`.
