@@ -1,0 +1,92 @@
+[
+ {
+  "id": "g1",
+  "voice": "bm_george",
+  "speed": 1.08,
+  "text": "Now, here's where people get even more nervous. Asking for favors."
+ },
+ {
+  "id": "g2",
+  "voice": "bm_george",
+  "speed": 1.06,
+  "text": "Step three. Stop framing favors as weak questions. Make a clear, polite request instead."
+ },
+ {
+  "id": "g3",
+  "voice": "bm_george",
+  "speed": 1.08,
+  "text": "Listen to how most people ask for help."
+ },
+ {
+  "id": "w1",
+  "voice": "bm_george",
+  "speed": 1.06,
+  "text": "Could you bring me some water?"
+ },
+ {
+  "id": "w2",
+  "voice": "bm_george",
+  "speed": 1.06,
+  "text": "Could you edit this video?"
+ },
+ {
+  "id": "w3",
+  "voice": "bm_george",
+  "speed": 1.06,
+  "text": "Could you send this email?"
+ },
+ {
+  "id": "g5",
+  "voice": "bm_george",
+  "speed": 1.08,
+  "text": "Could you make that call, or talk to them for me?"
+ },
+ {
+  "id": "g6",
+  "voice": "bm_george",
+  "speed": 1.08,
+  "text": "A \"could you\" question sounds hesitant, and invites a \"maybe later\"."
+ },
+ {
+  "id": "g7",
+  "voice": "bm_george",
+  "speed": 1.05,
+  "text": "So, shift the opening word. Lead with please, and state the task clearly."
+ },
+ {
+  "id": "p1",
+  "voice": "bm_george",
+  "speed": 1.0,
+  "text": "Please edit this video for me."
+ },
+ {
+  "id": "p2",
+  "voice": "bm_george",
+  "speed": 1.0,
+  "text": "Please send that text message."
+ },
+ {
+  "id": "p3",
+  "voice": "bm_george",
+  "speed": 1.0,
+  "text": "Please talk to them for me."
+ },
+ {
+  "id": "g9",
+  "voice": "bm_george",
+  "speed": 1.07,
+  "text": "You stay humble and respectful, while removing every ounce of vagueness about what actually needs to get done."
+ },
+ {
+  "id": "a6",
+  "voice": "bm_george",
+  "speed": 1.0,
+  "text": "Continue to the next chapter."
+ },
+ {
+  "id": "a7",
+  "voice": "bm_george",
+  "speed": 1.0,
+  "text": "And subscribe to my channel, for more psychology content."
+ }
+]
