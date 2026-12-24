@@ -7,6 +7,7 @@ A series of vertical Shorts (1080x1920, 24 fps), animated in code as a 3D paper 
 | 1. Why Trying to Impress People Backfires | `chapter-1-why-impressing-people-backfires/ch1-why-impressing-people-backfires.mp4` | 0:29 |
 | 2. New York, 1936 & The Brain-Scan Trap | `chapter-2-brain-scan-trap/ch2-brain-scan-trap.mp4` | 0:41 |
 | 3. Habit 1: Be Genuinely Interested | `chapter-3-be-genuinely-interested/ch3-be-genuinely-interested.mp4` | 0:58 |
+| 4. Habit 2: Skip Shallow Compliments | `chapter-4-skip-shallow-compliments/ch4-skip-shallow-compliments.mp4` | 1:05 |
 
 Each chapter folder holds:
 
@@ -32,7 +33,7 @@ ffmpeg -framerate 24 -i frames/%05d.jpg -i fin.wav -c:v libx264 -crf 19 -pix_fmt
 ```
 
 To re-record the narration, `voice.py` needs the `kokoro-onnx` package and its model files in a `models/` folder
-inside the chapter (`k.onnx`, and the `bm_george` voice as `bm_george.bin`; Chapter 3 also uses `am_fenrir.bin` and `am_puck.bin`). They are too large to keep here. After
+inside the chapter (`k.onnx`, and the `bm_george` voice as `bm_george.bin`; Chapter 3 also uses `am_fenrir.bin` and `am_puck.bin`, Chapter 4 also uses `am_fenrir.bin`). They are too large to keep here. After
 changing a line, delete `voices/words.json`; `timeline.py` then needs `faster-whisper` to time the words again.
 
 Scenes and camera are in `main.js`, characters in `chars.js`, paper and pop-up helpers in `lib.js`.
