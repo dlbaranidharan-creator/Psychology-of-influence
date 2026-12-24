@@ -9,6 +9,7 @@ A series of vertical Shorts (1080x1920, 24 fps), animated in code as a 3D paper 
 | 3. Habit 1: Be Genuinely Interested | `chapter-3-be-genuinely-interested/ch3-be-genuinely-interested.mp4` | 0:58 |
 | 4. Habit 2: Skip Shallow Compliments | `chapter-4-skip-shallow-compliments/ch4-skip-shallow-compliments.mp4` | 1:05 |
 | 5. Habit 3: Make Clear Requests | `chapter-5-make-clear-requests/ch5-make-clear-requests.mp4` | 0:56 |
+| 6. The Big Twist: Debunking the Viral 74% Myth | `chapter-6-because-twist/ch6-because-twist.mp4` | 0:56 |
 
 Each chapter folder holds:
 
