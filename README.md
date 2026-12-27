@@ -11,6 +11,7 @@ A series of vertical Shorts (1080x1920, 24 fps), animated in code as a 3D paper 
 | 5. Habit 3: Make Clear Requests | `chapter-5-make-clear-requests/ch5-make-clear-requests.mp4` | 0:56 |
 | 6. The Big Twist: Debunking the Viral 74% Myth | `chapter-6-because-twist/ch6-because-twist.mp4` | 0:56 |
 | 7. Habit 4: The Six-Word Phrase | `chapter-7-six-words/ch7-six-words.mp4` | 0:44 |
+| 8. Habit 5: Kill Them With Kindness | `chapter-8-kill-them-with-kindness/ch8-kill-them-with-kindness.mp4` | 1:18 |
 
 Each chapter folder holds:
 
@@ -36,7 +37,7 @@ ffmpeg -framerate 24 -i frames/%05d.jpg -i fin.wav -c:v libx264 -crf 19 -pix_fmt
 ```
 
 To re-record the narration, `voice.py` needs the `kokoro-onnx` package and its model files in a `models/` folder
-inside the chapter (`k.onnx`, and the `bm_george` voice as `bm_george.bin`; Chapter 3 also uses `am_fenrir.bin` and `am_puck.bin`, Chapters 4 and 7 also use `am_fenrir.bin`). They are too large to keep here. After
+inside the chapter (`k.onnx`, and the `bm_george` voice as `bm_george.bin`; Chapter 3 also uses `am_fenrir.bin` and `am_puck.bin`, Chapters 4, 7 and 8 also use `am_fenrir.bin`). They are too large to keep here. After
 changing a line, delete `voices/words.json`; `timeline.py` then needs `faster-whisper` to time the words again.
 
 Scenes and camera are in `main.js`, characters in `chars.js`, paper and pop-up helpers in `lib.js`.
