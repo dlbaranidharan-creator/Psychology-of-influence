@@ -20,6 +20,7 @@ A series of vertical Shorts (1080x1920, 24 fps), animated in code as a 3D paper 
 |---|---|---|
 | 10 Everyday Products That Fooled Millions | `extra-10-products-that-fooled-millions/10-products-that-fooled-millions.mp4` | 1:31 |
 | 10 Cheap Things That Beat Expensive Luxury Products | `extra-10-cheap-things-that-beat-luxury/10-cheap-things-that-beat-luxury.mp4` | 1:38 |
+| 5 Stocks That Could Pay Buffett's Berkshire $3.13 Billion a Year | `extra-buffett-3-13-billion-dividends/buffett-3-13-billion-dividends.mp4` | 1:41 |
 
 Standalone videos in the same style, at 30 fps: use `-framerate 30` when rebuilding them. Each folder also holds `cover.jpg`
 (made with `node shoot.js thumb`), `captions.json` (how the lines split into captions) and `build/cuts.json` (shot times for `audio.py`).
