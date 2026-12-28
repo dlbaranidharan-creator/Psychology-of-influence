@@ -14,13 +14,14 @@ A series of vertical Shorts (1080x1920, 24 fps), animated in code as a 3D paper 
 | 8. Habit 5: Kill Them With Kindness | `chapter-8-kill-them-with-kindness/ch8-kill-them-with-kindness.mp4` | 1:18 |
 | 9. The Five-Pillar Influence Map (finale) | `chapter-9-influence-map/ch9-influence-map.mp4` | 0:52 |
 
-## Extra video
+## Extra videos
 
 | Video | File | Length |
 |---|---|---|
 | 10 Everyday Products That Fooled Millions | `extra-10-products-that-fooled-millions/10-products-that-fooled-millions.mp4` | 1:31 |
+| 10 Cheap Things That Beat Expensive Luxury Products | `extra-10-cheap-things-that-beat-luxury/10-cheap-things-that-beat-luxury.mp4` | 1:38 |
 
-A standalone video in the same style, at 30 fps: use `-framerate 30` when rebuilding it. Its folder also holds `cover.jpg`
+Standalone videos in the same style, at 30 fps: use `-framerate 30` when rebuilding them. Each folder also holds `cover.jpg`
 (made with `node shoot.js thumb`), `captions.json` (how the lines split into captions) and `build/cuts.json` (shot times for `audio.py`).
 
 Each chapter folder holds:
@@ -47,7 +48,7 @@ ffmpeg -framerate 24 -i frames/%05d.jpg -i fin.wav -c:v libx264 -crf 19 -pix_fmt
 ```
 
 To re-record the narration, `voice.py` needs the `kokoro-onnx` package and its model files in a `models/` folder
-inside the chapter (`k.onnx`, and the `bm_george` voice as `bm_george.bin`; Chapter 3 also uses `am_fenrir.bin` and `am_puck.bin`, Chapters 4, 7, 8 and 9 also use `am_fenrir.bin`, Chapter 9 uses `bm_fable.bin`, and the extra video uses only `am_onyx.bin`). They are too large to keep here. After
+inside the chapter (`k.onnx`, and the `bm_george` voice as `bm_george.bin`; Chapter 3 also uses `am_fenrir.bin` and `am_puck.bin`, Chapters 4, 7, 8 and 9 also use `am_fenrir.bin`, Chapter 9 uses `bm_fable.bin`, and the extra videos use only `am_onyx.bin`). They are too large to keep here. After
 changing a line, delete `voices/words.json`; `timeline.py` then needs `faster-whisper` to time the words again.
 
 Scenes and camera are in `main.js`, characters in `chars.js`, paper and pop-up helpers in `lib.js`.
