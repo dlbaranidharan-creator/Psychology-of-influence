@@ -24,6 +24,7 @@ A series of vertical Shorts (1080x1920, 24 fps), animated in code as a 3D paper 
 | One Drop. Three Bills. | `extra-one-drop-three-bills/one-drop-three-bills.mp4` | 0:53 |
 | One Leak. Triple Bill. | `extra-one-leak-triple-bill/one-leak-triple-bill.mp4` | 1:12 |
 | The $3 Fix | `extra-the-three-dollar-fix/the-three-dollar-fix.mp4` | 1:19 |
+| The January Bill: 8 Hidden Costs of Christmas | `extra-the-january-bill/the-january-bill.mp4` | 1:59 |
 
 Standalone videos in the same style, at 30 fps: use `-framerate 30` when rebuilding them. Each folder also holds `cover.jpg`
 (made with `node shoot.js thumb`), `captions.json` (how the lines split into captions) and `build/cuts.json` (shot times for `audio.py`).
@@ -51,7 +52,7 @@ ffmpeg -framerate 24 -i frames/%05d.jpg -i fin.wav -c:v libx264 -crf 19 -pix_fmt
   -c:a aac -b:a 256k -movflags +faststart ../video.mp4
 ```
 
-For One Drop. Three Bills., replace the `-af` value with `"volume=6dB,aresample=192000,alimiter=limit=0.82:attack=3:release=60:level=0,aresample=48000"`. One Leak. Triple Bill. uses the same line with `volume=5dB`, and The $3 Fix with `volume=6.5dB`.
+For One Drop. Three Bills., replace the `-af` value with `"volume=6dB,aresample=192000,alimiter=limit=0.82:attack=3:release=60:level=0,aresample=48000"`. One Leak. Triple Bill. uses the same line with `volume=5dB`, The $3 Fix with `volume=6.5dB`, and The January Bill with `volume=6dB`.
 
 To re-record the narration, `voice.py` needs the `kokoro-onnx` package and its model files in a `models/` folder
 inside the chapter (`k.onnx`, and the `bm_george` voice as `bm_george.bin`; Chapter 3 also uses `am_fenrir.bin` and `am_puck.bin`, Chapters 4, 7, 8 and 9 also use `am_fenrir.bin`, Chapter 9 uses `bm_fable.bin`, and the extra videos use `am_onyx.bin`, plus `am_puck.bin` for One Drop. Three Bills.). They are too large to keep here. After
