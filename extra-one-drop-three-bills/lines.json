@@ -1,0 +1,56 @@
+[
+ {
+  "id": "a1",
+  "voice": "am_puck",
+  "speed": 0.89,
+  "text": "It's just one drop. Drops don't cost anything."
+ },
+ {
+  "id": "a2",
+  "voice": "am_onyx",
+  "speed": 0.87,
+  "text": "You're paying for that drop three times."
+ },
+ {
+  "id": "a3",
+  "voice": "am_puck",
+  "speed": 0.91,
+  "text": "Three times? It's barely wet!"
+ },
+ {
+  "id": "a4",
+  "voice": "am_onyx",
+  "speed": 0.84,
+  "text": "Barely wet? Watch this."
+ },
+ {
+  "id": "b1",
+  "voice": "am_onyx",
+  "speed": 0.89,
+  "text": "Rotherham, England. Eighteen forty five. Inside a smoky brass foundry."
+ },
+ {
+  "id": "b2",
+  "voice": "am_onyx",
+  "speed": 0.91,
+  "text": "An inventor introduces the screw-down tap. It helps bring running water indoors. But it also creates, a silent leak."
+ },
+ {
+  "id": "c1",
+  "voice": "am_onyx",
+  "speed": 0.91,
+  "text": "One drip per second can waste more than three thousand gallons a year."
+ },
+ {
+  "id": "c2",
+  "voice": "am_onyx",
+  "speed": 0.91,
+  "text": "That's more than a hundred and eighty full showers."
+ },
+ {
+  "id": "c3",
+  "voice": "am_onyx",
+  "speed": 0.89,
+  "text": "Your brain ignores it, because it arrives one tiny drop at a time."
+ }
+]
