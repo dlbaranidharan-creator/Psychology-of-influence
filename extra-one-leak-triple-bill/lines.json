@@ -1,0 +1,74 @@
+[
+ {
+  "id": "d1",
+  "voice": "am_onyx",
+  "speed": 0.88,
+  "text": "Why three times?"
+ },
+ {
+  "id": "d2",
+  "voice": "am_onyx",
+  "speed": 0.9,
+  "text": "First, incoming water. Your city treats and pumps that water, through miles of pipes."
+ },
+ {
+  "id": "d3",
+  "voice": "am_onyx",
+  "speed": 0.9,
+  "text": "Second, sewer charges. Many cities calculate sewer fees, using incoming water consumption."
+ },
+ {
+  "id": "d4",
+  "voice": "am_onyx",
+  "speed": 0.9,
+  "text": "Third, energy. If the leak is on the hot-water side, your heater may use energy, replacing wasted hot water."
+ },
+ {
+  "id": "e1",
+  "voice": "am_onyx",
+  "speed": 0.89,
+  "text": "Inside older faucets, a tiny rubber washer presses against a metal valve seat."
+ },
+ {
+  "id": "e2",
+  "voice": "am_onyx",
+  "speed": 0.88,
+  "text": "Years of twisting and squeezing flatten, harden, and crack that rubber."
+ },
+ {
+  "id": "e3",
+  "voice": "am_onyx",
+  "speed": 0.86,
+  "text": "Water slips through."
+ },
+ {
+  "id": "e4",
+  "voice": "am_onyx",
+  "speed": 0.9,
+  "text": "Modern faucets use cartridges, precision discs, and rubber O-rings."
+ },
+ {
+  "id": "e5",
+  "voice": "am_onyx",
+  "speed": 0.9,
+  "text": "But mineral deposits can damage those seals too."
+ },
+ {
+  "id": "f1",
+  "voice": "am_onyx",
+  "speed": 0.88,
+  "text": "And there's a hidden accelerator. Water pressure."
+ },
+ {
+  "id": "f2",
+  "voice": "am_onyx",
+  "speed": 0.89,
+  "text": "Residential plumbing pressure should generally stay at or below eighty P S I."
+ },
+ {
+  "id": "f3",
+  "voice": "am_onyx",
+  "speed": 0.89,
+  "text": "Excessive pressure can shorten the life of washers and cartridges."
+ }
+]
