@@ -1,0 +1,92 @@
+[
+ {
+  "id": "g1",
+  "voice": "am_onyx",
+  "speed": 0.9,
+  "text": "Zoom out from your kitchen."
+ },
+ {
+  "id": "g2",
+  "voice": "am_onyx",
+  "speed": 0.9,
+  "text": "Household leaks across America waste nearly one trillion gallons of water, every year."
+ },
+ {
+  "id": "g3",
+  "voice": "am_onyx",
+  "speed": 0.9,
+  "text": "Your kitchen faucet isn't working alone."
+ },
+ {
+  "id": "g4",
+  "voice": "am_onyx",
+  "speed": 0.9,
+  "text": "Shower heads, toilet flappers, and hidden pipe leaks contribute too."
+ },
+ {
+  "id": "h1",
+  "voice": "am_onyx",
+  "speed": 0.92,
+  "text": "Here's the good news! Fixing household leaks, can save money."
+ },
+ {
+  "id": "h2",
+  "voice": "am_onyx",
+  "speed": 0.91,
+  "text": "Turn off the water supply."
+ },
+ {
+  "id": "h3",
+  "voice": "am_onyx",
+  "speed": 0.91,
+  "text": "Release the remaining pressure."
+ },
+ {
+  "id": "h4",
+  "voice": "am_onyx",
+  "speed": 0.91,
+  "text": "Remove the worn washer or cartridge."
+ },
+ {
+  "id": "h5",
+  "voice": "am_onyx",
+  "speed": 0.91,
+  "text": "And take the old part to the hardware store, to find an exact replacement."
+ },
+ {
+  "id": "h6",
+  "voice": "am_onyx",
+  "speed": 1.0,
+  "text": "But if a new washer doesn't stop the leak, the valve seat itself may be damaged."
+ },
+ {
+  "id": "h7",
+  "voice": "am_onyx",
+  "speed": 0.91,
+  "text": "That's when a licensed plumber earns the callout fee."
+ },
+ {
+  "id": "i1",
+  "voice": "am_onyx",
+  "speed": 0.87,
+  "text": "Your faucet was never just dripping."
+ },
+ {
+  "id": "i2",
+  "voice": "am_onyx",
+  "speed": 0.87,
+  "text": "It was running, a three thousand gallon tab."
+ },
+ {
+  "id": "i3",
+  "voice": "am_onyx",
+  "speed": 0.95,
+  "text": "A tiny leak never stays tiny."
+ },
+ {
+  "id": "i4",
+  "voice": "am_onyx",
+  "speed": 0.84,
+  "text": "It just bills you. Quietly."
+ }
+]
